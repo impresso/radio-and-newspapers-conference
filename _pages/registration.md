@@ -14,5 +14,4 @@ The “Radio and Newspapers” conference is free, but registration is required 
 
 The conference takes place in person in Lausanne. For those unable to attend, it will be possible to follow the conference online, but not to interact with participants on site.
 
-Please complete the registration form below ([or click here to fill the form directly, if not displayed correctly](LINK)):
-
+**Registration is now closed**
